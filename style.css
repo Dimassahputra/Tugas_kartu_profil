@@ -1,0 +1,135 @@
+/* =============================
+   1. CSS Reset dan Box Model
+============================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =============================
+   2. Styling Umum Halaman
+============================= */
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: linear-gradient(135deg, #4a90e2, #6ec1e4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* =============================
+   3. Kartu Profil (#profile-card)
+============================= */
+#profile-card {
+    background-color: #ffffff;
+    width: 320px;
+    padding: 25px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease;
+}
+
+#profile-card:hover {
+    transform: translateY(-5px);
+}
+
+/* =============================
+   4. Foto Profil
+============================= */
+#profile-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    border: 3px solid #4a90e2;
+}
+
+/* =============================
+   5. Nama & Status
+============================= */
+#profile-card h1 {
+    font-size: 1.4em;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.role {
+    color: #4a90e2;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+/* =============================
+   6. Deskripsi
+============================= */
+.desc {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* =============================
+   7. Info Kontak
+============================= */
+.info {
+    text-align: left;
+    font-size: 0.9em;
+    color: #333;
+    margin-bottom: 25px;
+    background: #f7f9fc;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.info p {
+    margin-bottom: 8px;
+}
+
+.info a {
+    color: #4a90e2;
+    text-decoration: none;
+}
+
+.info a:hover {
+    text-decoration: underline;
+}
+
+/* =============================
+   8. Tombol Aksi
+============================= */
+.btn-primary,
+.btn-secondary,
+.btn-tertiary {
+    display: inline-block;
+    padding: 8px 14px;
+    margin: 5px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.9em;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #4a90e2;
+}
+
+.btn-secondary {
+    background-color: #97c8dd;
+}
+
+.btn-tertiary {
+    background-color: #184877;
+}
+
+.btn-primary:hover,
+.btn-secondary:hover,
+.btn-tertiary:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
